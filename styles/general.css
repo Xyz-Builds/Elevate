@@ -10,7 +10,22 @@ body {
   margin: 0;
   padding: 0;
   width: 100%;
-  background-color: #f4efe9;
+  min-height: 100vh;
+  background-color: #111111;
+  background-image:
+    linear-gradient(
+      120deg,
+      rgba(10, 12, 18, 0.62),
+      rgba(28, 26, 22, 0.4) 36%,
+      rgba(6, 8, 12, 0.72)
+    ),
+    url("../images/heroBG.jpg");
+  backdrop-filter: brightness(0.6);
+  -webkit-backdrop-filter: brightness(0.6);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   overflow-x: hidden;
   scrollbar-color: rgb(193, 193, 193) rgb(54, 54, 54);
   transition:
@@ -24,7 +39,8 @@ main {
   position: relative;
   overflow-x: hidden;
   box-sizing: border-box;
-  display: block;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
 }
 
